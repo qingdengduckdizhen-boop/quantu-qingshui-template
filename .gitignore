@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist*/
+.env
+.env.*
+!.env.example
+data/
+*.log
+*.apk
+*.mp4
+*.tsbuildinfo
+.DS_Store
+.kimix-*
